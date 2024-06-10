@@ -255,7 +255,7 @@ def create_county_health_charts(df_ranking_cv,df_all_counties,fips_county='01011
     # Add the first chart to the first column
     fig.add_trace(go.Bar(x=sorted_df['Data_Value'], y=sorted_df['Measure_short'],
                         orientation='h', marker_color=colors_mapped,
-                        hovertemplate='%{y}: %{x:.2f}%<br>Contribution to UnHealth Score: %{customdata[1]:.2f}',
+                        hovertemplate='{y}: %{x:.2f}%<br>Contribution to UnHealth Score: %{customdata[1]:.2f}',
                         customdata=sorted_df[['Data_Value','absolute_contribution']],
                         name=''),
                 row=1, col=1)
