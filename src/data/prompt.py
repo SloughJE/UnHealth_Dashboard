@@ -6,7 +6,7 @@ Please format the summary as follows:
 - Use **bold** for key terms and important health conditions.
 - Use *italic* for any advice or recommendations.
 - Under each heading, list relevant points as bullet points.
-- For the Local Public Health Context, start with a brief introduction to the county's health status, followed by bullet points for relevant specific measures, especially given the patient's history. The Local Health Measures state the prevelance of a health status in proportion (higher is more unhealthy), with their absolute_contribution to the UnHealth Score, and the rank per county. The (>=18) indicates the age range. The Local Health Summary states the UnHealth Score and rank. 
+- For the Local Public Health Context, start with a brief introduction to the county's health status, followed by bullet points for relevant specific measures, especially given the patient's history. The Local Health Measures state the prevalence of a health status in proportion (higher is more unhealthy), with their absolute_contribution to the UnHealth Score, and the rank per county. The (>=18) indicates the age range. The Local Health Summary states the UnHealth Score and rank. 
 - Conclude the summary with a clear call to action or next steps under the "Preparation for Consultation" heading.
 
 
